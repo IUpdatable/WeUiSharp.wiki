@@ -3,10 +3,6 @@
     <h1 align="center" style="border-bottom: none">WeUiSharp</h1>
 </p>
 
-<p  align="center">
-    中文 | <a href="https://github.com/IUpdatable/WeUiSharp/blob/master/README-en.md">English</a>
-</p>
-
 <p align="center">
     基于 WPF 实现的仿 Windows 桌面版微信 UI 界面库<br>
 An unofficial UI library for Windows WeChat based on WPF implementation
